@@ -64,6 +64,7 @@ This is an attempt to provide as many as good learning resources for beginners a
 1. [Advanced JavaScript Crash Course](https://youtu.be/R9I85RhI7Cg)
 2. [Asynchronous JavaScript Crash Course](https://youtu.be/exBgWAIeIeg)
 3. [JavaScript DOM Manipulation – Full Course for Beginners](https://youtu.be/5fb2aPlgoys)
+4. [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - Written reference on JavaScript number precision and JSON identifier handling.
 
 ### Projects
 
